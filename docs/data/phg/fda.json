@@ -2,19 +2,19 @@
  "clearances": [
   {
    "date": "2026-09-25",
-   "k_number": "K262548",
-   "device": "EPIQ Inspira Series Diagnostic Ultrasound System; Affiniti Series Diagnostic Ultrasound System",
-   "applicant": "Philips Ultrasound, LLC",
-   "decision": "Substantially Equivalent",
-   "panel": "Radiology"
-  },
-  {
-   "date": "2026-09-25",
    "k_number": "K261262",
    "device": "Altis Full Face Mask",
    "applicant": "Respironics, Inc.",
    "decision": "Substantially Equivalent",
    "panel": "Anesthesiology"
+  },
+  {
+   "date": "2026-09-25",
+   "k_number": "K262548",
+   "device": "EPIQ Inspira Series Diagnostic Ultrasound System; Affiniti Series Diagnostic Ultrasound System",
+   "applicant": "Philips Ultrasound, LLC",
+   "decision": "Substantially Equivalent",
+   "panel": "Radiology"
   },
   {
    "date": "2026-09-03",
@@ -266,19 +266,19 @@
   },
   {
    "date": "2025-10-24",
-   "k_number": "K252645",
-   "device": "LumiGuide Equipment R2.1; LumiGuide Wire; LumiGuide 3D Hub",
-   "applicant": "Philips Medical Systems Nederland B.V.",
-   "decision": "Substantially Equivalent",
-   "panel": "Cardiovascular"
-  },
-  {
-   "date": "2025-10-24",
    "k_number": "K251827",
    "device": "Azurion R3.1",
    "applicant": "Philips Medical Systems B.V.",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
+  },
+  {
+   "date": "2025-10-24",
+   "k_number": "K252645",
+   "device": "LumiGuide Equipment R2.1; LumiGuide Wire; LumiGuide 3D Hub",
+   "applicant": "Philips Medical Systems Nederland B.V.",
+   "decision": "Substantially Equivalent",
+   "panel": "Cardiovascular"
   },
   {
    "date": "2025-10-17",
@@ -322,6 +322,39 @@
   }
  ],
  "recalls": [
+  {
+   "date": "2026-11-25",
+   "started": "2026-10-15",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+   "event_id": "100086",
+   "recall_number": "Z-0482-2027",
+   "product": "Philips Azurion systems. Containing the below descriptions and corresponding Model Numbers.     1. Azurion 3 M12, Model Numbers: 722063, 722221.     2. Azurion 3 M15, Model Numbers: 722064, 722222.    3. Azurion 5 M12, M",
+   "reason": "When a power supply failure occurs during a start or restart, the Power Distribution Unit does not provide the required direct current power to essential system components. As a result, the system does not successfully complete the (re-)start, imaging functionality is unavailable, and the system rem"
+  },
+  {
+   "date": "2026-11-25",
+   "started": "2023-12-21",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "firm": "Philips Ultrasound, LLC",
+   "event_id": "100131",
+   "recall_number": "Z-0473-2027",
+   "product": "EPIQ Ultrasound Systems, REF: 795200, 795201, 795204, 795205, 795206, 795231, 795232, 795234, 795236, 795237, 795239, 795240, 795241, 795242, 795244, 795245, 795247, 795248, 795251, 795253, 795257, 795258, 795263.",
+   "reason": "Diagnostic ultrasound systems have slide controls that adjust brightness range of gain compensation over a unique 2D image region, which may become unresponsive after multiple system start-ups/reboots. Rebooting systems may not recover TGC Slide Controls. The technical solution to correct affected s"
+  },
+  {
+   "date": "2026-11-25",
+   "started": "2026-10-01",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "firm": "Philips Ultrasound, LLC",
+   "event_id": "100039",
+   "recall_number": "Z-0470-2027",
+   "product": "Philips EPIQ Elite Diagnostic Ultrasound System, Model: 795125",
+   "reason": "Due to software issue with ultrasound system, doppler sample is displayed shallower than its actual measurement location, potentially causing inaccurate blood flow velocity measurements and misdiagnosis."
+  },
   {
    "date": "2026-11-18",
    "started": "2022-03-11",
@@ -1388,39 +1421,6 @@
    "recall_number": "Z-1961-2026",
    "product": "Philips Ingenia Ambition X with MR Elastography (MRE).     1. Model Number (REF): 781356.     2. Model Number (REF): 782109.     3. Model Number (REF): 782138.     4. Model Number (REF): 782160.",
    "reason": "The potential for stiffness value errors when a specific range of image reconstruction parameters is used in combination with Resoundant's algorithm, leading to the reconstruction voxel size settings in the default MRE scan protocol displaying too small."
-  },
-  {
-   "date": "2026-05-06",
-   "started": "2026-04-14",
-   "classification": "Class II",
-   "status": "Ongoing",
-   "firm": "Philips North America",
-   "event_id": "98779",
-   "recall_number": "Z-1967-2026",
-   "product": "Philips SmartPath to dStream for XR and 3.0T with MR Elastography (MRE).     1. Model Number (REF): 781270.     2. Model Number (REF): 782113.",
-   "reason": "The potential for stiffness value errors when a specific range of image reconstruction parameters is used in combination with Resoundant's algorithm, leading to the reconstruction voxel size settings in the default MRE scan protocol displaying too small."
-  },
-  {
-   "date": "2026-05-06",
-   "started": "2026-04-14",
-   "classification": "Class II",
-   "status": "Ongoing",
-   "firm": "Philips North America",
-   "event_id": "98779",
-   "recall_number": "Z-1965-2026",
-   "product": "Philips SmartPath to dStream for 1.5T with MR Elastography (MRE).     1. Model Number (REF): 781260.     2. Model Number (REF): 782112.",
-   "reason": "The potential for stiffness value errors when a specific range of image reconstruction parameters is used in combination with Resoundant's algorithm, leading to the reconstruction voxel size settings in the default MRE scan protocol displaying too small."
-  },
-  {
-   "date": "2026-04-22",
-   "started": "2026-03-19",
-   "classification": "Class II",
-   "status": "Ongoing",
-   "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
-   "event_id": "98576",
-   "recall_number": "Z-1805-2026",
-   "product": "Philips AneurysmFlow. Model Number: 001015.     AneurysmFlow is a software medical device (Interventional Tool) intended to be used in combination with a Philips interventional X-ray system and 3DRA data.",
-   "reason": "Potential safety issue involving the Mean Aneurysm Flow Amplitude (MAFA) ratio of AneurysmFlow (Interventional Tool). Philips has determined that the MAFA ratio does not provide reliable prognostic information regarding aneurysm occlusion following Flow Diverter Stent treatment, however despite bein"
   }
  ]
 }

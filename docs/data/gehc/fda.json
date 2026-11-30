@@ -1,6 +1,14 @@
 {
  "clearances": [
   {
+   "date": "2026-11-17",
+   "k_number": "K262393",
+   "device": "Voluson Signature 16;Voluson Signature 18;Voluson Signature 20",
+   "applicant": "GE Medical Systems Ultrasound and Primary care Diagnostics, LLC",
+   "decision": "Substantially Equivalent",
+   "panel": "Radiology"
+  },
+  {
    "date": "2026-11-13",
    "k_number": "K261303",
    "device": "SIGNA\u0099 PET/MR",
@@ -18,17 +26,17 @@
   },
   {
    "date": "2026-10-02",
-   "k_number": "K261042",
-   "device": "Lung Guidance",
-   "applicant": "GE Medical Systems Ultrasound & Primary Care Diagnostics, LLC",
+   "k_number": "K261933",
+   "device": "Voluson Expert 18; Voluson Expert 20; Voluson Expert 22",
+   "applicant": "GE Medical Systems Ultrasound and Primary care Diagnostics, LLC",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
   {
    "date": "2026-10-02",
-   "k_number": "K261933",
-   "device": "Voluson Expert 18; Voluson Expert 20; Voluson Expert 22",
-   "applicant": "GE Medical Systems Ultrasound and Primary care Diagnostics, LLC",
+   "k_number": "K261042",
+   "device": "Lung Guidance",
+   "applicant": "GE Medical Systems Ultrasound & Primary Care Diagnostics, LLC",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
@@ -162,17 +170,17 @@
   },
   {
    "date": "2026-03-24",
-   "k_number": "K260673",
-   "device": "LOGIQ Vita; LOGIQ Vita Pro; LOGIQ Vita Express; LOGIQ Vita Plus; LOGIQ Vita Power; LOGIQ S20; LOGIQ S20 Pro; LOGIQ S20 Express; LOGIQ S20 Plus; LOGIQ S20 Power",
-   "applicant": "GE Medical Systems Ultrasound and Primary Care Diagnostics",
+   "k_number": "K260087",
+   "device": "Senographe Pristina; SenoBright HD; Pristina Serena; Pristina Serena Bright",
+   "applicant": "GE Medical Systems SCS",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
   {
    "date": "2026-03-24",
-   "k_number": "K260087",
-   "device": "Senographe Pristina; SenoBright HD; Pristina Serena; Pristina Serena Bright",
-   "applicant": "GE Medical Systems SCS",
+   "k_number": "K260673",
+   "device": "LOGIQ Vita; LOGIQ Vita Pro; LOGIQ Vita Express; LOGIQ Vita Plus; LOGIQ Vita Power; LOGIQ S20; LOGIQ S20 Pro; LOGIQ S20 Express; LOGIQ S20 Plus; LOGIQ S20 Power",
+   "applicant": "GE Medical Systems Ultrasound and Primary Care Diagnostics",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
@@ -226,17 +234,17 @@
   },
   {
    "date": "2026-01-08",
-   "k_number": "K253370",
-   "device": "LOGIQ Totus",
-   "applicant": "GE Medical Systems Ultrasound and Primary Care Diagnostics",
+   "k_number": "K253639",
+   "device": "View",
+   "applicant": "GE Healthcare",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
   {
    "date": "2026-01-08",
-   "k_number": "K253639",
-   "device": "View",
-   "applicant": "GE Healthcare",
+   "k_number": "K253370",
+   "device": "LOGIQ Totus",
+   "applicant": "GE Medical Systems Ultrasound and Primary Care Diagnostics",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
@@ -311,17 +319,20 @@
    "applicant": "Ge Medical Systems, LLC",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
-  },
-  {
-   "date": "2025-07-25",
-   "k_number": "K251322",
-   "device": "Venue; Venue Go; Venue Fit; Venue Sprint",
-   "applicant": "GE Medical Systems Ultrasound and Primary Care Diagnostics",
-   "decision": "Substantially Equivalent",
-   "panel": "Radiology"
   }
  ],
  "recalls": [
+  {
+   "date": "2026-11-25",
+   "started": "2026-08-27",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "firm": "GE Healthcare LLC",
+   "event_id": "99911",
+   "recall_number": "Z-0448-2027",
+   "product": "SIGNA Artist    SIGNA Artist Evo",
+   "reason": "Due to an exposed sharp edge inside electronic cabinet that could damage power cables which could potentially pose an electrical fault such as an arc flash"
+  },
   {
    "date": "2026-11-18",
    "started": "2026-10-09",
@@ -1409,17 +1420,6 @@
    "event_id": "97187",
    "recall_number": "Z-2313-2025",
    "product": "GE SIGNA Premier XT (China Only), Nuclear Magnetic Resonance Imaging System",
-   "reason": "GE HealthCare has become aware that for certain MR systems (SIGNA Artist, SIGNA Voyager, Discovery MR450 1.5T, Optima MR450w 1.5T, SIGNA Architect, SIGNA Premier, SIGNA UHP, Discovery MR750 3.0T, Discovery MR750w 3.0T, SIGNA Hero, SIGNA PET/MR, SIGNA Artist Evo, SIGNA Voyager AIR (China Only), SIGNA"
-  },
-  {
-   "date": "2025-08-20",
-   "started": "2025-06-20",
-   "classification": "Class II",
-   "status": "Ongoing",
-   "firm": "GE Medical Systems, LLC",
-   "event_id": "97187",
-   "recall_number": "Z-2300-2025",
-   "product": "GE Signa Voyager, Nuclear Magnetic Resonance Imaging System",
    "reason": "GE HealthCare has become aware that for certain MR systems (SIGNA Artist, SIGNA Voyager, Discovery MR450 1.5T, Optima MR450w 1.5T, SIGNA Architect, SIGNA Premier, SIGNA UHP, Discovery MR750 3.0T, Discovery MR750w 3.0T, SIGNA Hero, SIGNA PET/MR, SIGNA Artist Evo, SIGNA Voyager AIR (China Only), SIGNA"
   }
  ]

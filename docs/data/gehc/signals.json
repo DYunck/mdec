@@ -26,5 +26,13 @@
   "right_5d": false,
   "after_10d": -1.45,
   "right_10d": false
+ },
+ {
+  "time": "2026-12-04T13:18-05:00",
+  "label": "Bullish",
+  "score": 41,
+  "price": 84.03,
+  "direction": "up",
+  "headline": "Bullish, but options are pricey"
  }
 ]

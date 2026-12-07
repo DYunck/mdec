@@ -2,19 +2,19 @@
  "clearances": [
   {
    "date": "2026-09-25",
-   "k_number": "K261262",
-   "device": "Altis Full Face Mask",
-   "applicant": "Respironics, Inc.",
-   "decision": "Substantially Equivalent",
-   "panel": "Anesthesiology"
-  },
-  {
-   "date": "2026-09-25",
    "k_number": "K262548",
    "device": "EPIQ Inspira Series Diagnostic Ultrasound System; Affiniti Series Diagnostic Ultrasound System",
    "applicant": "Philips Ultrasound, LLC",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
+  },
+  {
+   "date": "2026-09-25",
+   "k_number": "K261262",
+   "device": "Altis Full Face Mask",
+   "applicant": "Respironics, Inc.",
+   "decision": "Substantially Equivalent",
+   "panel": "Anesthesiology"
   },
   {
    "date": "2026-09-03",
@@ -138,17 +138,17 @@
   },
   {
    "date": "2026-03-27",
-   "k_number": "K253595",
-   "device": "EPIQ Series Diagnostic Ultrasound System, Affiniti Series Diagnostic Ultrasound System",
-   "applicant": "Philips Ultrasound, LLC",
+   "k_number": "K253649",
+   "device": "Spectral CT Verida Family",
+   "applicant": "Philips Medical Systems Technologies , Ltd.",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
   {
    "date": "2026-03-27",
-   "k_number": "K253649",
-   "device": "Spectral CT Verida Family",
-   "applicant": "Philips Medical Systems Technologies , Ltd.",
+   "k_number": "K253595",
+   "device": "EPIQ Series Diagnostic Ultrasound System, Affiniti Series Diagnostic Ultrasound System",
+   "applicant": "Philips Ultrasound, LLC",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
@@ -266,19 +266,19 @@
   },
   {
    "date": "2025-10-24",
-   "k_number": "K251827",
-   "device": "Azurion R3.1",
-   "applicant": "Philips Medical Systems B.V.",
-   "decision": "Substantially Equivalent",
-   "panel": "Radiology"
-  },
-  {
-   "date": "2025-10-24",
    "k_number": "K252645",
    "device": "LumiGuide Equipment R2.1; LumiGuide Wire; LumiGuide 3D Hub",
    "applicant": "Philips Medical Systems Nederland B.V.",
    "decision": "Substantially Equivalent",
    "panel": "Cardiovascular"
+  },
+  {
+   "date": "2025-10-24",
+   "k_number": "K251827",
+   "device": "Azurion R3.1",
+   "applicant": "Philips Medical Systems B.V.",
+   "decision": "Substantially Equivalent",
+   "panel": "Radiology"
   },
   {
    "date": "2025-10-17",
@@ -322,6 +322,28 @@
   }
  ],
  "recalls": [
+  {
+   "date": "2026-12-02",
+   "started": "2026-10-30",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "firm": "Philips Healthcare (Suzhou) Co., Ltd.",
+   "event_id": "100312",
+   "recall_number": "Z-0410-2027",
+   "product": "Incisive CT, Product Codes: 728143, and 728144.",
+   "reason": "Philips has identified software issues on Philips Incisive CT system with software V4.5 and/or VS.0 that  could affect the Precise Position function and/or Bolus Tracking exam of your CT system{s)."
+  },
+  {
+   "date": "2026-12-02",
+   "started": "2026-10-16",
+   "classification": "Class III",
+   "status": "Ongoing",
+   "firm": "Philips North America",
+   "event_id": "100156",
+   "recall_number": "Z-0554-2027",
+   "product": "Dual Invasive Blood Pressure (IBP) Adapter. Product/Model Number: 989803199741. Utilized in the below systems with corresponding Product/Model Numbers.     1. IntelliVue Multi-Measurement Module X3; Product/Model Number:",
+   "reason": "Potential for the Dual IBP Adapter to fail to maintain  defibrillation protection if two non-defibrillation proof transducers are connected simultaneously."
+  },
   {
    "date": "2026-11-25",
    "started": "2026-10-15",
@@ -1398,28 +1420,6 @@
    "event_id": "98779",
    "recall_number": "Z-1962-2026",
    "product": "Philips Ingenia Elition S with MR Elastography (MRE).     1. Model Number (REF): 781357.     2. Model Number (REF): 782106.     3. Model Number (REF): 782137.",
-   "reason": "The potential for stiffness value errors when a specific range of image reconstruction parameters is used in combination with Resoundant's algorithm, leading to the reconstruction voxel size settings in the default MRE scan protocol displaying too small."
-  },
-  {
-   "date": "2026-05-06",
-   "started": "2026-04-14",
-   "classification": "Class II",
-   "status": "Ongoing",
-   "firm": "Philips North America",
-   "event_id": "98779",
-   "recall_number": "Z-1969-2026",
-   "product": "Philips Upgrade to MR 7700 with MR Elastography (MRE).     1. Model Number (REF): 782130.",
-   "reason": "The potential for stiffness value errors when a specific range of image reconstruction parameters is used in combination with Resoundant's algorithm, leading to the reconstruction voxel size settings in the default MRE scan protocol displaying too small."
-  },
-  {
-   "date": "2026-05-06",
-   "started": "2026-04-14",
-   "classification": "Class II",
-   "status": "Ongoing",
-   "firm": "Philips North America",
-   "event_id": "98779",
-   "recall_number": "Z-1961-2026",
-   "product": "Philips Ingenia Ambition X with MR Elastography (MRE).     1. Model Number (REF): 781356.     2. Model Number (REF): 782109.     3. Model Number (REF): 782138.     4. Model Number (REF): 782160.",
    "reason": "The potential for stiffness value errors when a specific range of image reconstruction parameters is used in combination with Resoundant's algorithm, leading to the reconstruction voxel size settings in the default MRE scan protocol displaying too small."
   }
  ]

@@ -1,6 +1,14 @@
 {
  "clearances": [
   {
+   "date": "2026-11-24",
+   "k_number": "K260658",
+   "device": "IMMULITE 2000 3gAllergy Specific IgE Vantage: IMMULITE 2000 rAra h 8; IMMULITE 2000 rAra h 9",
+   "applicant": "Siemens Healthcare Diagnostics Products, Ltd.",
+   "decision": "Substantially Equivalent",
+   "panel": "Immunology"
+  },
+  {
    "date": "2026-11-10",
    "k_number": "DEN250069",
    "device": "Atellica IM Neurofilament Light Chain (NfL)",
@@ -194,17 +202,17 @@
   },
   {
    "date": "2026-04-23",
-   "k_number": "K252815",
-   "device": "ProBeam 360 Proton Therapy System v3.0",
-   "applicant": "Varian Medical Systems, Inc.",
+   "k_number": "K253752",
+   "device": "ARTIS genio floor; ARTIS icono.explore floor",
+   "applicant": "Siemens Medical Solutions USA, Inc.",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
   {
    "date": "2026-04-23",
-   "k_number": "K253752",
-   "device": "ARTIS genio floor; ARTIS icono.explore floor",
-   "applicant": "Siemens Medical Solutions USA, Inc.",
+   "k_number": "K252815",
+   "device": "ProBeam 360 Proton Therapy System v3.0",
+   "applicant": "Varian Medical Systems, Inc.",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
@@ -308,14 +316,6 @@
    "date": "2025-11-17",
    "k_number": "K253487",
    "device": "ACUSON Maple Diagnostic Ultrasound System; ACUSON Maple Select Diagnostic Ultrasound System",
-   "applicant": "Siemens Medical Solutions USA, Inc.",
-   "decision": "Substantially Equivalent",
-   "panel": "Radiology"
-  },
-  {
-   "date": "2025-11-13",
-   "k_number": "K253457",
-   "device": "ACUSON Juniper Diagnostic Ultrasound System; ACUSON Juniper Select Diagnostic Ultrasound System",
    "applicant": "Siemens Medical Solutions USA, Inc.",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"

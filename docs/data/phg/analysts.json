@@ -1,10 +1,10 @@
 {
  "targets": {
   "low": 29.7,
-  "mean": 33.88,
+  "mean": 33.78,
   "median": 32.5,
   "high": 41.0,
-  "current": 30.49
+  "current": 29.36
  },
  "count": 5,
  "rating_key": "none",

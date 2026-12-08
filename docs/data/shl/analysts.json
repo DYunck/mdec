@@ -1,10 +1,10 @@
 {
  "targets": {
-  "low": 37.0,
-  "mean": 47.17,
+  "low": 39.0,
+  "mean": 47.67,
   "median": 47.5,
   "high": 57.4,
-  "current": 44.81
+  "current": 44.59
  },
  "count": 20,
  "rating_key": "buy",

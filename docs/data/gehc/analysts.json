@@ -4,16 +4,16 @@
   "mean": 89.25857,
   "median": 90.0,
   "high": 100.43,
-  "current": 80.53
+  "current": 77.84
  },
  "count": 21,
  "rating_key": "buy",
- "rating_mean": 1.82609,
+ "rating_mean": 1.91304,
  "mix": {
   "strongBuy": 5,
   "buy": 11,
-  "hold": 7,
-  "sell": 0,
+  "hold": 6,
+  "sell": 1,
   "strongSell": 0
  },
  "changes": [

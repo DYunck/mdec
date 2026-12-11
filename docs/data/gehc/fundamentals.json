@@ -1,9 +1,9 @@
 {
- "market_cap": 36410658816.0,
- "pe": 17.816372,
- "forward_pe": 14.642111,
- "ps": 1.6827961,
- "ev_ebitda": 12.3,
+ "market_cap": 35194404864.0,
+ "pe": 16.92174,
+ "forward_pe": 14.15301,
+ "ps": 1.6265844,
+ "ev_ebitda": 11.962,
  "div_yield": 19.0,
  "beta": 0.682,
  "revenue": 21636999168.0,
@@ -14,6 +14,6 @@
  "free_cash_flow": 1831124992.0,
  "high_52w": 89.77,
  "low_52w": 58.75,
- "short_pct_float": 0.045,
+ "short_pct_float": 0.045700002,
  "financial_currency": "USD"
 }

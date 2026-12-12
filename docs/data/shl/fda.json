@@ -1388,28 +1388,6 @@
    "recall_number": "Z-0740-2025",
    "product": "epoc NXS Host; Siemens Material Number (SMN): 11413583(CN, KR) ; Software Version Number: 4.14.9.    Intended for use by trained medical professionals as an in vitro diagnostic device for the quantitative testing of samp",
    "reason": "Siemens Healthcare Diagnostics is recalling their epoc Blood Analysis System because of a software malfunction that occurs when specific criteria are met that can result in the incorrect patient name being assigned to a blood measurement by the device if the user of the device does not ensure verifi"
-  },
-  {
-   "date": "2024-12-11",
-   "started": "2024-11-04",
-   "classification": "Class II",
-   "status": "Ongoing",
-   "firm": "Siemens Healthcare Diagnostics, Inc.",
-   "event_id": "95644",
-   "recall_number": "Z-0597-2025",
-   "product": "Atellica CI Analyzer. Catalog Numbers: 10947347.",
-   "reason": "Potential that the IMT Diluent volume remaining (% remaining) does not decrease as expected on the Atellica CI Analyzer, potentially leading to the IMT Diluent being empty while still displaying that volume is remaining.  In this case Sodium (Na), Potassium (K) and Chloride (Cl) test results may be "
-  },
-  {
-   "date": "2024-12-11",
-   "started": "2024-10-21",
-   "classification": "Class II",
-   "status": "Ongoing",
-   "firm": "Siemens Healthcare Diagnostics, Inc.",
-   "event_id": "95666",
-   "recall_number": "Z-0599-2025",
-   "product": "Atellica\u00c2\u00bf CH \u00c2\u00bf2-Microglobulin (B2M) - In vitro diagnostic use in the quantitative determination of \u00c2\u00bf2-microglobulin in human serum and plasma.  Siemens Material Number (SMN): 11097635",
-   "reason": "Potential for falsely depressed auto-diluted  results for samples above the measuring interval of 18.00 mg/L, up to 30.00 mg/L, when using the Atellica CH \u00c2\u00bf2-Microglobulin (B2M) reagent."
   }
  ]
 }

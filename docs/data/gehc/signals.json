@@ -35,6 +35,8 @@
   "direction": "up",
   "headline": "Bullish, but options are pricey",
   "after_1d": 0.26,
-  "right_1d": true
+  "right_1d": true,
+  "after_5d": -6.69,
+  "right_5d": false
  }
 ]

@@ -98,17 +98,17 @@
   },
   {
    "date": "2026-05-27",
-   "k_number": "K260207",
-   "device": "Multimodality Simulation Workspace (MM Sim) (v1.0.0)",
-   "applicant": "Philips Medical Systems Nederland B.V.",
+   "k_number": "K260680",
+   "device": "EPIQ Series Diagnostic Ultrasound Systems; Affiniti Series Diagnostic Ultrasound Systems",
+   "applicant": "Philips Ultrasound, LLC",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
   {
    "date": "2026-05-27",
-   "k_number": "K260680",
-   "device": "EPIQ Series Diagnostic Ultrasound Systems; Affiniti Series Diagnostic Ultrasound Systems",
-   "applicant": "Philips Ultrasound, LLC",
+   "k_number": "K260207",
+   "device": "Multimodality Simulation Workspace (MM Sim) (v1.0.0)",
+   "applicant": "Philips Medical Systems Nederland B.V.",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },

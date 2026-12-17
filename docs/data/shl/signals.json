@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "time": "2026-12-17T11:00-05:00",
+  "label": "Bullish",
+  "score": 43,
+  "price": 44.25,
+  "direction": "up",
+  "headline": "Trend and momentum point up"
+ }
+]

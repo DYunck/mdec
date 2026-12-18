@@ -37,6 +37,8 @@
   "after_1d": 0.26,
   "right_1d": true,
   "after_5d": -6.69,
-  "right_5d": false
+  "right_5d": false,
+  "after_10d": -6.4,
+  "right_10d": false
  }
 ]

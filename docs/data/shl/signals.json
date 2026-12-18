@@ -5,6 +5,8 @@
   "score": 43,
   "price": 44.25,
   "direction": "up",
-  "headline": "Trend and momentum point up"
+  "headline": "Trend and momentum point up",
+  "after_1d": 0.09,
+  "right_1d": true
  }
 ]

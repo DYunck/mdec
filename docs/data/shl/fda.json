@@ -202,17 +202,17 @@
   },
   {
    "date": "2026-04-23",
-   "k_number": "K253752",
-   "device": "ARTIS genio floor; ARTIS icono.explore floor",
-   "applicant": "Siemens Medical Solutions USA, Inc.",
+   "k_number": "K252815",
+   "device": "ProBeam 360 Proton Therapy System v3.0",
+   "applicant": "Varian Medical Systems, Inc.",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
   {
    "date": "2026-04-23",
-   "k_number": "K252815",
-   "device": "ProBeam 360 Proton Therapy System v3.0",
-   "applicant": "Varian Medical Systems, Inc.",
+   "k_number": "K253752",
+   "device": "ARTIS genio floor; ARTIS icono.explore floor",
+   "applicant": "Siemens Medical Solutions USA, Inc.",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },

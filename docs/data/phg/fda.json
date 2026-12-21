@@ -1,6 +1,22 @@
 {
  "clearances": [
   {
+   "date": "2026-12-11",
+   "k_number": "K263184",
+   "device": "SmartDiagnost",
+   "applicant": "Philips Medical Systems Dmc GmbH",
+   "decision": "Substantially Equivalent",
+   "panel": "Radiology"
+  },
+  {
+   "date": "2026-12-07",
+   "k_number": "K260901",
+   "device": "EarlyVue VS30 Vital Signs Monitor (863380/ VS30)",
+   "applicant": "Philips Medizin Systeme B\u00f6blingen GmbH",
+   "decision": "Substantially Equivalent",
+   "panel": "Cardiovascular"
+  },
+  {
    "date": "2026-09-25",
    "k_number": "K262548",
    "device": "EPIQ Inspira Series Diagnostic Ultrasound System; Affiniti Series Diagnostic Ultrasound System",
@@ -90,16 +106,16 @@
   },
   {
    "date": "2026-05-27",
-   "k_number": "K260123",
-   "device": "EPIQ Series Diagnostic Ultrasound System",
+   "k_number": "K260680",
+   "device": "EPIQ Series Diagnostic Ultrasound Systems; Affiniti Series Diagnostic Ultrasound Systems",
    "applicant": "Philips Ultrasound, LLC",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
   {
    "date": "2026-05-27",
-   "k_number": "K260680",
-   "device": "EPIQ Series Diagnostic Ultrasound Systems; Affiniti Series Diagnostic Ultrasound Systems",
+   "k_number": "K260123",
+   "device": "EPIQ Series Diagnostic Ultrasound System",
    "applicant": "Philips Ultrasound, LLC",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
@@ -138,17 +154,17 @@
   },
   {
    "date": "2026-03-27",
-   "k_number": "K253649",
-   "device": "Spectral CT Verida Family",
-   "applicant": "Philips Medical Systems Technologies , Ltd.",
+   "k_number": "K253595",
+   "device": "EPIQ Series Diagnostic Ultrasound System, Affiniti Series Diagnostic Ultrasound System",
+   "applicant": "Philips Ultrasound, LLC",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
   {
    "date": "2026-03-27",
-   "k_number": "K253595",
-   "device": "EPIQ Series Diagnostic Ultrasound System, Affiniti Series Diagnostic Ultrasound System",
-   "applicant": "Philips Ultrasound, LLC",
+   "k_number": "K253649",
+   "device": "Spectral CT Verida Family",
+   "applicant": "Philips Medical Systems Technologies , Ltd.",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
   },
@@ -303,25 +319,42 @@
    "applicant": "Philips Medical Systems Nederland B.V.",
    "decision": "Substantially Equivalent",
    "panel": "Radiology"
-  },
-  {
-   "date": "2025-09-02",
-   "k_number": "K250453",
-   "device": "IntelliVue Patient Monitor 6100 (6100); IntelliVue Patient Monitor 6300 (6300); IntelliVue Patient Monitor 6500 (6500)",
-   "applicant": "Philips Medizin Systeme B\u00f6blingen GmbH",
-   "decision": "Substantially Equivalent",
-   "panel": "Cardiovascular"
-  },
-  {
-   "date": "2025-08-06",
-   "k_number": "K250569",
-   "device": "Cardiologs Holter Platform",
-   "applicant": "Philips France Commercial",
-   "decision": "Substantially Equivalent",
-   "panel": "Cardiovascular"
   }
  ],
  "recalls": [
+  {
+   "date": "2026-12-16",
+   "started": "2026-10-08",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+   "event_id": "100348",
+   "recall_number": "Z-0596-2027",
+   "product": "BV Endura 2.2 Model 718074,   BV Endura 2.3 Model 718075,  BV Pulsera 2.2 Model 718094,  BV Pulsera 2.3 Model 718095.",
+   "reason": "Philips has become aware of a potential safety issue with the hand switch used with the Zenition 90,  Zenition 70, Zenition 50, Zenition 30, Veradius, Veradius Neo, Veradius Unity, BV Pulsera and BV Endura  systems where there is a possibility of temporary unintended radiation exposure."
+  },
+  {
+   "date": "2026-12-16",
+   "started": "2026-10-08",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+   "event_id": "100348",
+   "recall_number": "Z-0595-2027",
+   "product": "Veradius Model 718130,  Veradius Neo Model 718131,  Veradius Unity Model 718132",
+   "reason": "Philips has become aware of a potential safety issue with the hand switch used with the Zenition 90,  Zenition 70, Zenition 50, Zenition 30, Veradius, Veradius Neo, Veradius Unity, BV Pulsera and BV Endura  systems where there is a possibility of temporary unintended radiation exposure."
+  },
+  {
+   "date": "2026-12-16",
+   "started": "2026-10-08",
+   "classification": "Class II",
+   "status": "Ongoing",
+   "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+   "event_id": "100348",
+   "recall_number": "Z-0594-2027",
+   "product": "Zenition 90 Model 718134, Zenition 70 Model 718133, Zenition 50 Model 718096, Zenition 30 Model 718076",
+   "reason": "Philips has become aware of a potential safety issue with the hand switch used with the Zenition 90,  Zenition 70, Zenition 50, Zenition 30, Veradius, Veradius Neo, Veradius Unity, BV Pulsera and BV Endura  systems where there is a possibility of temporary unintended radiation exposure."
+  },
   {
    "date": "2026-12-02",
    "started": "2026-10-30",
@@ -1387,39 +1420,6 @@
    "event_id": "98779",
    "recall_number": "Z-1964-2026",
    "product": "Philips MR 7700 with MR Elastography (MRE).     1. Model Number (REF): 782120.     2. Model Number (REF): 782153.",
-   "reason": "The potential for stiffness value errors when a specific range of image reconstruction parameters is used in combination with Resoundant's algorithm, leading to the reconstruction voxel size settings in the default MRE scan protocol displaying too small."
-  },
-  {
-   "date": "2026-05-06",
-   "started": "2026-04-14",
-   "classification": "Class II",
-   "status": "Ongoing",
-   "firm": "Philips North America",
-   "event_id": "98779",
-   "recall_number": "Z-1953-2026",
-   "product": "Philips Achieva 3.0T with MR Elastography (MRE).     1. Model Number (REF): 781278.",
-   "reason": "The potential for stiffness value errors when a specific range of image reconstruction parameters is used in combination with Resoundant's algorithm, leading to the reconstruction voxel size settings in the default MRE scan protocol displaying too small."
-  },
-  {
-   "date": "2026-05-06",
-   "started": "2026-04-14",
-   "classification": "Class II",
-   "status": "Ongoing",
-   "firm": "Philips North America",
-   "event_id": "98779",
-   "recall_number": "Z-1954-2026",
-   "product": "Philips Evolution Upgrade 1.5T with MR Elastography (MRE).     1. Model Number (REF): 782116    2. Model Number (REF): 782148.     3. Model Number (REF): 782166.",
-   "reason": "The potential for stiffness value errors when a specific range of image reconstruction parameters is used in combination with Resoundant's algorithm, leading to the reconstruction voxel size settings in the default MRE scan protocol displaying too small."
-  },
-  {
-   "date": "2026-05-06",
-   "started": "2026-04-14",
-   "classification": "Class II",
-   "status": "Ongoing",
-   "firm": "Philips North America",
-   "event_id": "98779",
-   "recall_number": "Z-1962-2026",
-   "product": "Philips Ingenia Elition S with MR Elastography (MRE).     1. Model Number (REF): 781357.     2. Model Number (REF): 782106.     3. Model Number (REF): 782137.",
    "reason": "The potential for stiffness value errors when a specific range of image reconstruction parameters is used in combination with Resoundant's algorithm, leading to the reconstruction voxel size settings in the default MRE scan protocol displaying too small."
   }
  ]

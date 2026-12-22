@@ -4,7 +4,7 @@
   "mean": 90.0187,
   "median": 90.0,
   "high": 100.43,
-  "current": 78.71
+  "current": 78.46
  },
  "count": 23,
  "rating_key": "buy",
@@ -17,6 +17,33 @@
   "strongSell": 0
  },
  "changes": [
+  {
+   "date": "2026-12-09",
+   "firm": "Citigroup",
+   "to": "Sell",
+   "from": "Neutral",
+   "action": "down",
+   "target": 79.0,
+   "prior_target": 79.0
+  },
+  {
+   "date": "2026-12-08",
+   "firm": "UBS",
+   "to": "Neutral",
+   "from": "Neutral",
+   "action": "main",
+   "target": 89.0,
+   "prior_target": 80.0
+  },
+  {
+   "date": "2026-11-18",
+   "firm": "BTIG",
+   "to": "Buy",
+   "from": "Buy",
+   "action": "main",
+   "target": 91.0,
+   "prior_target": 83.0
+  },
   {
    "date": "2026-11-11",
    "firm": "Argus Research",
@@ -78,33 +105,6 @@
    "from": "Buy",
    "action": "main",
    "target": 83.0,
-   "prior_target": 75.0
-  },
-  {
-   "date": "2026-10-12",
-   "firm": "BTIG",
-   "to": "Buy",
-   "from": "Buy",
-   "action": "main",
-   "target": 75.0,
-   "prior_target": 79.0
-  },
-  {
-   "date": "2026-10-07",
-   "firm": "Barclays",
-   "to": "Overweight",
-   "from": "",
-   "action": "init",
-   "target": 85.0,
-   "prior_target": 0.0
-  },
-  {
-   "date": "2026-10-05",
-   "firm": "Citigroup",
-   "to": "Neutral",
-   "from": "Neutral",
-   "action": "main",
-   "target": 71.0,
    "prior_target": 75.0
   }
  ]

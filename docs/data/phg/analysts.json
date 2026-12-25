@@ -18,15 +18,6 @@
  },
  "changes": [
   {
-   "date": "2026-12-08",
-   "firm": "UBS",
-   "to": "Sell",
-   "from": "Neutral",
-   "action": "down",
-   "target": 0.0,
-   "prior_target": 0.0
-  },
-  {
    "date": "2026-08-03",
    "firm": "UBS",
    "to": "Neutral",
@@ -104,6 +95,15 @@
    "to": "Buy",
    "from": "Hold",
    "action": "up",
+   "target": 0.0,
+   "prior_target": 0.0
+  },
+  {
+   "date": "2022-01-12",
+   "firm": "Citigroup",
+   "to": "Neutral",
+   "from": "Buy",
+   "action": "down",
    "target": 0.0,
    "prior_target": 0.0
   }

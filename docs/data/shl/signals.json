@@ -7,6 +7,8 @@
   "direction": "up",
   "headline": "Trend and momentum point up",
   "after_1d": 0.09,
-  "right_1d": true
+  "right_1d": true,
+  "after_5d": 4.63,
+  "right_5d": true
  }
 ]

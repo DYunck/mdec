@@ -47,6 +47,8 @@
   "score": 50,
   "price": 80.01,
   "direction": "up",
-  "headline": "Conditions favor buying calls"
+  "headline": "Conditions favor buying calls",
+  "after_1d": -0.9,
+  "right_1d": false
  }
 ]
